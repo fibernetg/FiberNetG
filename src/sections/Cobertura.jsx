@@ -5,25 +5,10 @@ import ScrollReveal from "../components/ScrollReveal"; // Única importación a�
 
 const COBERTURA_DATA = [
   {
-    municipio: "Rayón, Chiapas",
-    estado: "Cobertura Total",
+    municipio: "Cobertura Activa",
+    estado: "Red Operativa",
     tipo: "Fibra Óptica + Wireless",
-    zonas: [
-      "Barrio San Miguel",
-      "Barrio San Juan",
-      "Barrio Guadalupe",
-      "Barrio El Centro",
-      "Barrio Santa Cruz",
-      "Barrio San Antonio",
-      "Y comunidades aledañas...",
-    ],
-    activo: true,
-  },
-  {
-    municipio: "Municipios Vecinos",
-    estado: "Cobertura Activa",
-    tipo: "Enlace Wireless de Alta Capacidad",
-    zonas: ["Pantepec", "Solosuchiapa", "Tapilula"],
+    zonas: ["RAYÓN", "PANTEPEC", "SOLOSUCHIAPA", "TAPILULA"],
     activo: true,
   },
   {
