@@ -137,7 +137,7 @@ const Cobertura = () => {
                   <div className="w-full flex-1 overflow-y-auto pr-1 custom-scrollbar mb-6">
                     <p className="text-xs uppercase tracking-wider text-slate-400 font-bold mb-3 text-left">
                       {item.activo
-                        ? "Localidades cubiertas:"
+                        ? "Municipios cubiertas:"
                         : "Planes de red:"}
                     </p>
                     <ul className="space-y-2.5 text-left">

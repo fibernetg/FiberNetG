@@ -91,7 +91,7 @@ const Faq = () => {
     {
       question: "¿Hasta qué lugares abarca la red de internet?",
       answer:
-        "Nuestra base principal de operaciones se encuentra en Rayón, Chiapas, ofreciendo cobertura total en Barrio San Miguel, Barrio San Juan, Barrio Guadalupe, Barrio El Centro, Barrio Santa Cruz y Barrio San Antonio. Asimismo, contamos con cobertura en nuestros municipios vecinos: Pantepec, Solosuchiapa y Tapilula. Muy pronto habilitaremos la red en Ixhuatán y Tapalapa.",
+        "Nuestra base principal de operaciones se encuentra en Rayón Chiapas. Asimismo, contamos con cobertura en nuestros municipios: Pantepec, Solosuchiapa y Tapilula. Muy pronto habilitaremos la red en Ixhuatán y Tapalapa.",
     },
     {
       question: "¿Qué incluye el costo de contratación e instalación?",
